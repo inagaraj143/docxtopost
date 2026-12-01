@@ -3,7 +3,7 @@
  * Plugin Name:       DocxToWP – Import Word (DOCX) & Markdown to Posts, Pages & Custom Post Types
  * Plugin URI:        https://docxtowp.com
  * Description:       Import Word (.docx) and Markdown files into WordPress posts, pages and custom post types with preserved formatting. Upload, preview, and publish, no copy-paste needed.
- * Version:           1.5.1
+ * Version:           1.5.2
  * Author:            Nagaraj
  * Author URI:        https://twitter.com/Nagaraj_Dev143
  * License:           GPL-2.0+
@@ -24,13 +24,13 @@ if (defined('DTPOST_VERSION')) {
 	add_action(
 		'admin_notices',
 		function () {
-			echo '<div class="notice notice-error is-dismissible"><p><strong>DocxToPost Conflict:</strong> Another version of DocxToPost (likely the Pro version) is already active. Please deactivate it before activating the Free version to avoid conflicts.</p></div>';
+			echo '<div class="notice notice-error is-dismissible"><p><strong>DocxToWP conflict:</strong> Another copy of DocxToWP (likely DocxToWP Pro) is already active. Please deactivate it before activating the free version to avoid conflicts.</p></div>';
 		}
 	);
 	return;
 }
 
-define('DTPOST_VERSION', '1.5.1');
+define('DTPOST_VERSION', '1.5.2');
 define('DTPOST_PLUGIN_FILE', __FILE__);
 define('DTPOST_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('DTPOST_PLUGIN_URL', plugin_dir_url(__FILE__));
@@ -448,7 +448,7 @@ function dtpost_log_exception(\Throwable $e): void
 	if (defined('WP_DEBUG') && WP_DEBUG) {
 		error_log( // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
 			sprintf(
-				'DocxToPost: %s in %s:%d',
+				'DocxToWP: %s in %s:%d',
 				$e->getMessage(),
 				$e->getFile(),
 				$e->getLine()
@@ -551,7 +551,7 @@ add_filter('site_status_tests', 'dtpost_register_site_health_test');
 function dtpost_register_site_health_test(array $tests): array
 {
 	$tests['direct']['dtpost_requirements'] = array(
-		'label' => __('DocxToPost can convert documents', 'docxtowp'),
+		'label' => __('DocxToWP can convert documents', 'docxtowp'),
 		'test' => 'dtpost_site_health_check',
 	);
 
@@ -598,10 +598,10 @@ function dtpost_site_health_check(): array
 
 	if (empty($problems)) {
 		return array(
-			'label' => __('DocxToPost can convert documents', 'docxtowp'),
+			'label' => __('DocxToWP can convert documents', 'docxtowp'),
 			'status' => 'good',
 			'badge' => array('label' => __('Performance', 'docxtowp'), 'color' => 'blue'),
-			'description' => '<p>' . esc_html__('The extensions DocxToPost needs are installed, the upload directory is writable, and your file size limit is within what this server accepts.', 'docxtowp') . '</p>',
+			'description' => '<p>' . esc_html__('The extensions DocxToWP needs are installed, the upload directory is writable, and your file size limit is within what this server accepts.', 'docxtowp') . '</p>',
 			'test' => 'dtpost_requirements',
 		);
 	}
@@ -612,7 +612,7 @@ function dtpost_site_health_check(): array
 	}
 
 	return array(
-		'label' => __('DocxToPost cannot convert documents yet', 'docxtowp'),
+		'label' => __('DocxToWP cannot convert documents yet', 'docxtowp'),
 		'status' => 'critical',
 		'badge' => array('label' => __('Performance', 'docxtowp'), 'color' => 'blue'),
 		'description' => '<ul>' . $list . '</ul>',
@@ -788,7 +788,7 @@ function dtpost_render_notice(string $key, int $count): void
 		case 'review':
 			$body = sprintf(
 				/* translators: %d: number of documents the user has converted */
-				esc_html__('You have converted %d documents with DocxToPost. If it has saved you some copy-pasting, a short review helps other people find it.', 'docxtowp'),
+				esc_html__('You have converted %d documents with DocxToWP. If it has saved you some copy-pasting, a short review helps other people find it.', 'docxtowp'),
 				$count
 			);
 			$cta = sprintf(
@@ -949,8 +949,8 @@ function dtpost_register_admin_menu(): void
 	}
 
 	add_menu_page(
-		__('DocxToPost', 'docxtowp'),
-		__('DocxToPost', 'docxtowp'),
+		__('DocxToWP', 'docxtowp'),
+		__('DocxToWP', 'docxtowp'),
 		'upload_files',
 		'docxtowp',
 		'dtpost_render_upload_page',

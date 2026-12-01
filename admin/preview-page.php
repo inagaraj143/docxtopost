@@ -176,7 +176,7 @@ $session     = get_transient( $session_key );
 
 if ( ! $session ) {
 	?>
-	<div class="wrap"><h1><?php esc_html_e( 'DocxToPost', 'docxtowp' ); ?></h1>
+	<div class="wrap"><h1><?php esc_html_e( 'DocxToWP', 'docxtowp' ); ?></h1>
 	<div class="notice notice-warning inline"><p>
 		<?php esc_html_e( 'No document session found.', 'docxtowp' ); ?>
 		<a href="<?php echo esc_url( admin_url( 'admin.php?page=docxtowp' ) ); ?>"><?php esc_html_e( '← Upload a document first', 'docxtowp' ); ?></a>

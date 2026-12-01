@@ -4,7 +4,7 @@ Tags:              docx, word, google docs, markdown, importer
 Requires at least: 6.0
 Tested up to:      7.1.2
 Requires PHP:      8.0
-Stable tag:        1.5.1
+Stable tag:        1.5.2
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Import Word (.docx), Google Docs and Markdown as WordPress posts, pages or custo
 
 Copy a Word document into WordPress and it falls apart. Images go missing. Lists flatten. Tables lose their headers. You spend longer fixing the post than writing it.
 
-**DocxToPost** reads the .docx file itself, not the clipboard. Every heading, list, table and image comes through as real blocks, and every image lands in your Media Library with its alt text.
+**DocxToWP** reads the .docx file itself, not the clipboard. Every heading, list, table and image comes through as real blocks, and every image lands in your Media Library with its alt text.
 
 Markdown works the same way. Notes from Obsidian, Notion or Joplin, a README, or an answer from ChatGPT or Claude all import without reformatting.
 
@@ -71,7 +71,7 @@ The Upgrade screen inside the plugin compares Free and Pro side by side. [See Pr
 
 1. Install through the WordPress plugins screen, or upload the plugin files to `/wp-content/plugins/docxtowp`.
 2. Activate the plugin through the **Plugins** screen in WordPress.
-3. Go to **DocxToPost** in the admin menu and upload your first .docx or .md file.
+3. Go to **DocxToWP** in the admin menu and upload your first .docx or .md file.
 
 == Frequently Asked Questions ==
 
@@ -110,7 +110,7 @@ Save or export it as a `.md` file and upload that. All three produce standard Ma
 Yes. The confirmation screen has a "Move it to the trash" link, and the post stays recoverable from the Trash afterwards.
 
 = Why will my file not upload? =
-Go to Tools → Site Health → Status. DocxToPost adds a check there that reports the three usual causes: a missing PHP extension, an upload directory that is not writable, or a file size limit set higher than the server will actually accept.
+Go to Tools → Site Health → Status. DocxToWP adds a check there that reports the three usual causes: a missing PHP extension, an upload directory that is not writable, or a file size limit set higher than the server will actually accept.
 
 = What happens to images inside my Word document? =
 They are extracted, uploaded to the Media Library, and placed inline in the post. If you set alt text on an image in Word, that alt text comes with it.
@@ -156,6 +156,9 @@ The service is provided by Google: [Terms of Service](https://policies.google.co
 9. DocxToWP Pro import history: every past bulk import with its result, and Undo for any of them
 
 == Changelog ==
+
+= 1.5.2 =
+* Changed: the new name now shows everywhere inside the plugin too: the admin menu, page titles, the Pro page and the Site Health check say DocxToWP. Nothing else changes.
 
 = 1.5.1 =
 * Changed: the plugin is now called **DocxToWP**, the same name as its website and as DocxToWP Pro, so it is easy to tell they belong together. Nothing else changes: your settings and imported posts are untouched.
@@ -313,6 +316,9 @@ The service is provided by Google: [Terms of Service](https://policies.google.co
 * Role-based access control
 
 == Upgrade Notice ==
+
+= 1.5.2 =
+The admin menu and page titles now say DocxToWP too. Nothing else changes.
 
 = 1.5.1 =
 The plugin is now called DocxToWP, the same name as its website. Nothing else changes.

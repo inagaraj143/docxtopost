@@ -82,7 +82,7 @@ $installed = get_plugins();
 	</div>
 
 	<p class="dtpost-upgrade__standfirst">
-		<?php esc_html_e( 'Other WordPress plugins from the developer of DocxToPost.', 'docxtowp' ); ?>
+		<?php esc_html_e( 'Other WordPress plugins from the developer of DocxToWP.', 'docxtowp' ); ?>
 	</p>
 
 	<div class="dtpost-tools">

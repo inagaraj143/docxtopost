@@ -153,7 +153,7 @@ $compare = array(
 <div class="wrap dtpost-upgrade-wrap">
 
 	<div class="dtpost-page-title">
-		<h1><?php esc_html_e( 'DocxToPost Pro', 'docxtowp' ); ?></h1>
+		<h1><?php esc_html_e( 'DocxToWP Pro', 'docxtowp' ); ?></h1>
 		<?php dtpost_header_actions( 'header-upgrade' ); ?>
 	</div>
 
@@ -213,7 +213,7 @@ $compare = array(
 				<?php esc_html_e( 'It is a different file from the free plugin, even though the download page looks familiar.', 'docxtowp' ); ?>
 			</li>
 			<li>
-				<?php esc_html_e( 'Deactivate DocxToPost (this plugin). Both use the same admin menu, so running them together hides one of them.', 'docxtowp' ); ?>
+				<?php esc_html_e( 'Deactivate DocxToWP (this free plugin). Both use the same admin menu, so running them together hides one of them.', 'docxtowp' ); ?>
 			</li>
 			<li>
 				<?php esc_html_e( 'Go to Plugins → Add New → Upload Plugin, choose the .zip, then Install Now and Activate.', 'docxtowp' ); ?>

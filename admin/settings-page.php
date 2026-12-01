@@ -83,7 +83,7 @@ $status_options = array(
 );
 ?>
 <div class="wrap">
-<h1><?php esc_html_e( 'DocxToPost: Settings', 'docxtowp' ); ?></h1>
+<h1><?php esc_html_e( 'DocxToWP: Settings', 'docxtowp' ); ?></h1>
 
 <?php if ( $saved ) : ?>
 <div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Settings saved.', 'docxtowp' ); ?></p></div>

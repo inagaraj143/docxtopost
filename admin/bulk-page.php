@@ -66,7 +66,7 @@ $capabilities = array(
 	<div class="dtpost-pro-banner">
 		<span class="dtpost-pro-card__badge"><?php esc_html_e( 'Pro', 'docxtowp' ); ?></span>
 		<p>
-			<?php esc_html_e( 'Bulk import is part of DocxToPost Pro. This page describes what it does: the free plugin converts one document at a time, which it will keep doing whether or not you upgrade.', 'docxtowp' ); ?>
+			<?php esc_html_e( 'Bulk import is part of DocxToWP Pro. This page describes what it does: the free plugin converts one document at a time, which it will keep doing whether or not you upgrade.', 'docxtowp' ); ?>
 		</p>
 	</div>
 
