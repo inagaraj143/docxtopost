@@ -1,14 +1,14 @@
-=== DocxToPost – Import Word (DOCX) & Markdown to Posts, Pages & Custom Post Types ===
+=== DocxToWP – Import Word (DOCX) & Markdown to Posts, Pages & Custom Post Types ===
 Contributors:      nagarajdev
-Tags:              docx, word, markdown, importer, converter
+Tags:              docx, word, google docs, markdown, importer
 Requires at least: 6.0
 Tested up to:      7.1.2
 Requires PHP:      8.0
-Stable tag:        1.5.0
+Stable tag:        1.5.1
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
-Import Word (.docx) and Markdown files as WordPress posts, pages or custom post types. Images, headings and tables kept. No copy-paste.
+Import Word (.docx), Google Docs and Markdown as WordPress posts, pages or custom post types. Images, headings and tables kept. No copy-paste.
 
 == Description ==
 
@@ -156,6 +156,9 @@ The service is provided by Google: [Terms of Service](https://policies.google.co
 9. DocxToWP Pro import history: every past bulk import with its result, and Undo for any of them
 
 == Changelog ==
+
+= 1.5.1 =
+* Changed: the plugin is now called **DocxToWP**, the same name as its website and as DocxToWP Pro, so it is easy to tell they belong together. Nothing else changes: your settings and imported posts are untouched.
 
 = 1.5.0 =
 * Added: **footnotes and endnotes from Word.** A footnote's number used to disappear from the text, and its note was never imported. Now each reference is numbered in the order it appears and linked to its note, and the note links back.
@@ -310,6 +313,9 @@ The service is provided by Google: [Terms of Service](https://policies.google.co
 * Role-based access control
 
 == Upgrade Notice ==
+
+= 1.5.1 =
+The plugin is now called DocxToWP, the same name as its website. Nothing else changes.
 
 = 1.5.0 =
 Footnotes and endnotes in Word documents are now imported, numbered and linked, into WordPress's Footnotes block in the block editor.
